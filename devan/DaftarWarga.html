@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Akun - Lapor RT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="DaftarWarga.css">
+</head>
+<body>
+  <main class="screen">
+    <section class="daftar">
+
+      <div class="header">
+        <a class="back" href="index.html" aria-label="Kembali ke login">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 12H5"/>
+            <path d="M11 6l-6 6 6 6"/>
+          </svg>
+        </a>
+        <h1 class="header-title">Daftar akun</h1>
+      </div>
+
+      <form class="form" action="#" method="post">
+        <label class="label" for="nama">Nama lengkap</label>
+        <input class="input" type="text" id="nama" name="nama" placeholder="Masukkan namamu">
+
+        <label class="label" for="hp">Nomor hp</label>
+        <input class="input" type="tel" id="hp" name="hp" placeholder="08xxxxxxxxxxxxxx">
+
+        <label class="label" for="alamat">Alamat</label>
+        <input class="input input-alamat" type="text" id="alamat" name="alamat" placeholder="Contoh : Blok C No. 5">
+
+        <label class="label" for="password">Kata sandi</label>
+        <input class="input" type="password" id="password" name="password" placeholder="Masukkan sandi anda">
+
+        <p class="note">Akun akan diperiksa Ketua RT sebelum dapat digunakan.</p>
+
+        <button class="btn" type="submit">Daftar</button>
+      </form>
+
+    </section>
+  </main>
+</body>
+</html>

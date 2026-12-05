@@ -1,0 +1,127 @@
+/* CSS khusus halaman Daftar (daftar.html).
+   Berdiri sendiri, tidak bergantung pada style.css. */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --navy: #0a1a6b;
+  --text: #111827;
+  --muted: #6b7280;
+  --placeholder: #9ca3af;
+  --border: #e5e7eb;
+  --white: #ffffff;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #f3f4f6;
+  color: var(--text);
+}
+
+/* Frame layar seukuran iPhone 16 (390px) */
+.screen {
+  width: 100%;
+  max-width: 390px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--white);
+  display: flex;
+  align-items: center;
+}
+
+.daftar {
+  width: 100%;
+  padding: 24px 32px;
+}
+
+/* Header: tombol kembali + judul */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 32px;
+}
+
+.back {
+  width: 52px;
+  height: 52px;
+  background: var(--navy);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.header-title {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+/* Form */
+.label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.input {
+  width: 100%;
+  height: 48px;
+  padding: 0 16px;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--text);
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  outline: none;
+  margin-bottom: 16px;
+}
+
+.input::placeholder {
+  color: var(--placeholder);
+}
+
+.input:focus {
+  border-color: var(--navy);
+}
+
+/* Placeholder alamat berwarna biru keabuan seperti di desain */
+.input-alamat::placeholder {
+  color: #8f98c9;
+}
+
+/* Catatan di bawah form */
+.note {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.5;
+  margin-top: -4px;
+  margin-bottom: 12px;
+}
+
+/* Tombol */
+.btn {
+  width: 100%;
+  height: 48px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--white);
+  background: var(--navy);
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.92;
+}

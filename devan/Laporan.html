@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buat Laporan - Lapor RT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="laporan.css">
+</head>
+<body>
+  <main class="screen">
+
+    <header class="header">
+      <a class="back" href="beranda.html" aria-label="Kembali ke beranda">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"/>
+          <path d="M11 6l-6 6 6 6"/>
+        </svg>
+      </a>
+      <h1 class="header-title">Buat Laporan</h1>
+    </header>
+
+    <div class="form">
+
+      <!-- Simpan foto di folder img/ dengan nama sampah.jpg -->
+      <img class="photo" src="img/sampah.jpg" alt="Foto kondisi lokasi">
+
+      <span class="label">Kategori</span>
+
+      <!-- Penanda pilihan (:target). Harus berada sebelum .chips -->
+      <span class="kat" id="kat-jalan"></span>
+      <span class="kat" id="kat-lampu"></span>
+      <span class="kat" id="kat-sampah"></span>
+      <span class="kat" id="kat-lainnya"></span>
+
+      <div class="chips">
+        <a class="chip chip-jalan" href="#kat-jalan">Jalan</a>
+        <a class="chip chip-lampu" href="#kat-lampu">Lampu</a>
+        <a class="chip chip-sampah" href="#kat-sampah">Sampah</a>
+        <a class="chip chip-lainnya" href="#kat-lainnya">Lainnya</a>
+      </div>
+
+      <label class="label" for="lokasi">Lokasi</label>
+      <input class="input" type="text" id="lokasi" name="lokasi" placeholder="Pilih atau tulis lokasi">
+
+      <label class="label" for="deskripsi">Deskripsi</label>
+      <textarea class="textarea" id="deskripsi" name="deskripsi" placeholder="Ceritakan singkat kondisinya"></textarea>
+
+      <a class="btn-outline" href="LaporanTerkirim.html">Kirim Laporan</a>
+    </div>
+
+  </main>
+</body>
+</html>

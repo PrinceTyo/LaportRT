@@ -1,0 +1,167 @@
+/* CSS khusus halaman Detail Laporan (detail.html).
+   Berdiri sendiri, tidak bergantung pada CSS halaman lain. */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --navy: #0a1a6b;
+  --green: #15803d;
+  --brown: #9a3f0a;
+  --text: #111827;
+  --muted: #9ca3af;
+  --border: #e5e7eb;
+  --white: #ffffff;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #f3f4f6;
+  color: var(--text);
+}
+
+/* Frame layar seukuran iPhone 16 (390px) */
+.screen {
+  width: 100%;
+  max-width: 390px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--white);
+  padding: 56px 24px 40px;
+}
+
+/* Header: tombol kembali + judul */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.back {
+  width: 48px;
+  height: 48px;
+  background: var(--navy);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.header-title {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Foto laporan */
+.photo {
+  display: block;
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  background: #d1d5db;
+  border: 1px solid var(--navy);
+  border-radius: 18px;
+  margin-bottom: 20px;
+}
+
+/* Kartu ringkasan laporan */
+.summary {
+  background: var(--navy);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.summary-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 6px;
+}
+
+.summary-sub {
+  font-size: 11px;
+  color: #d3d7ee;
+  margin-bottom: 10px;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.badge-proses {
+  background: #fde9d3;
+  color: #b45309;
+}
+
+/* Status laporan */
+.section-title {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.status {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(17, 24, 39, 0.08);
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dot {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.dot-done {
+  background: var(--green);
+}
+
+.dot-now {
+  background: var(--brown);
+}
+
+.dot-next {
+  background: #e5e7eb;
+}
+
+.step-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.step-sub {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* Langkah yang belum tercapai tampil lebih pudar */
+.step-next .step-title {
+  color: #6b7280;
+}
