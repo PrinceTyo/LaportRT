@@ -1,0 +1,159 @@
+/* CSS khusus halaman Kelola Kas (KelolaKas.html).
+   Berdiri sendiri, tidak bergantung pada CSS halaman lain. */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --navy: #03196e;
+  --text: #050505;
+  --muted: #919191;
+  --success: #1a7f23;
+  --error: #931a30;
+  --card-border: rgba(0, 0, 0, 0.1);
+  --shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+  --white: #ffffff;
+  --bg: #fefefe;
+}
+
+body {
+  font-family: "Rubik", sans-serif;
+  background: #f3f4f6;
+  color: var(--text);
+}
+
+/* Frame layar seukuran iPhone 16 (390px) */
+.screen {
+  width: 100%;
+  max-width: 390px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--white);
+  padding: 61px 50px 120px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 26px;
+  margin-bottom: 34px;
+}
+
+/* Kartu saldo */
+.saldo {
+  height: 78px;
+  padding: 17px 9px 0;
+  margin-bottom: 18px;
+  background: var(--navy);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.saldo-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #fafafa;
+}
+
+.saldo-amount {
+  font-size: 20px;
+  color: var(--bg);
+  margin-top: 2px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  margin-bottom: 24px;
+  font-size: 12px;
+  color: #fafafa;
+  text-decoration: none;
+  background: var(--navy);
+  border-radius: 10px;
+}
+
+.btn:hover {
+  opacity: 0.92;
+}
+
+.label {
+  font-size: 11px;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+
+/* Daftar pengajuan pembayaran */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.notif {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 53px;
+  padding: 0 14px;
+  color: inherit;
+  text-decoration: none;
+  background: var(--bg);
+  border: 1px solid #d2d2d2;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.notif-title {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.notif-sub {
+  font-size: 8px;
+  color: var(--navy);
+  margin-top: 2px;
+}
+
+.notif-action {
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--navy);
+}
+
+/* Bottom navigation: menu aktif berupa lingkaran navy yang menonjol ke atas */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 390px;
+  height: 81px;
+  background: var(--navy);
+  border-radius: 15px 15px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 0 14px;
+}
+
+.nav-item {
+  width: 59px;
+  height: 59px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.nav-item.active {
+  background: var(--navy);
+  border-radius: 50%;
+  margin-top: -44px;
+  box-shadow: 0 0 0 10px var(--white);
+}

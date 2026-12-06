@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tolak Laporan - Lapor RT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="TolakLaporan.css">
+</head>
+<body>
+  <main class="screen">
+
+    <header class="header">
+      <a class="back" href="TinjauLaporan.html" aria-label="Kembali ke tinjau laporan">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"/>
+          <path d="M11 6l-6 6 6 6"/>
+        </svg>
+      </a>
+      <h1 class="header-title">Tolak Laporan</h1>
+    </header>
+
+    <form class="form" action="LaporanMasuk.html" method="get">
+      <p class="label">Pilih alasan cepat atau tulis sendiri</p>
+
+      <!-- Alasan cepat (radio disembunyikan, label jadi tombol) -->
+      <div class="chips">
+        <input class="chip-input" type="radio" name="alasan" id="a-ganda" value="Laporan ganda">
+        <label class="chip" for="a-ganda">Laporan ganda</label>
+        <input class="chip-input" type="radio" name="alasan" id="a-wewenang" value="Bukan wewenang RT">
+        <label class="chip" for="a-wewenang">Bukan wewenang RT</label>
+        <input class="chip-input" type="radio" name="alasan" id="a-foto" value="Foto tidak jelas">
+        <label class="chip" for="a-foto">Foto tidak jelas</label>
+      </div>
+
+      <label class="label" for="alasan-teks">Alasan penolakan</label>
+      <textarea class="textarea" id="alasan-teks" name="alasan-teks" placeholder="Jelaskan alasan agar warga memahami"></textarea>
+
+      <button class="btn" type="submit">Kirim penolakan</button>
+    </form>
+
+  </main>
+</body>
+</html>

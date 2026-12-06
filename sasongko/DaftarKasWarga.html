@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Kas Warga - Lapor RT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="DaftarKasWarga.css">
+</head>
+<body>
+  <main class="screen">
+
+    <header class="header">
+      <a class="back" href="#" aria-label="Kembali">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M19 12H5"/>
+          <path d="M11 6l-6 6 6 6"/>
+        </svg>
+      </a>
+      <h1 class="header-title">Daftar Kas Warga</h1>
+    </header>
+
+    <span class="label">Periode</span>
+
+    <section class="periode">
+      <div>
+        <p class="periode-title">Iuran Oktober</p>
+        <p class="periode-due">Jatuh tempo 15 Okt</p>
+      </div>
+      <p class="periode-amount">Rp 20.000</p>
+    </section>
+
+    <span class="label">Filter Status</span>
+
+    <!-- Filter status (radio disembunyikan, label jadi tombol). Harus berada sebelum .filter dan .list -->
+    <input class="filter-input" type="radio" name="filter" id="f-semua" checked>
+    <input class="filter-input" type="radio" name="filter" id="f-belum">
+    <input class="filter-input" type="radio" name="filter" id="f-lunas">
+
+    <div class="filter">
+      <label class="chip chip-semua" for="f-semua">Semua</label>
+      <label class="chip chip-belum" for="f-belum">Belum Lunas</label>
+      <label class="chip chip-lunas" for="f-lunas">Lunas</label>
+    </div>
+
+    <div class="list">
+      <a class="warga" data-status="belum" href="#">
+        <div>
+          <p class="warga-name">Ahmad Damar</p>
+          <p class="warga-no">No. 12</p>
+        </div>
+        <div class="warga-right">
+          <p class="warga-amount">Rp 20.000</p>
+          <span class="badge badge-belum">Belum Lunas</span>
+        </div>
+      </a>
+
+      <a class="warga" data-status="lunas" href="TandaiLunas.html">
+        <div>
+          <p class="warga-name">Devandika Zacky</p>
+          <p class="warga-no">No. 15</p>
+        </div>
+        <div class="warga-right">
+          <p class="warga-amount">Rp 20.000</p>
+          <span class="badge badge-lunas">Lunas</span>
+        </div>
+      </a>
+
+      <a class="warga" data-status="lunas" href="TandaiLunas.html">
+        <div>
+          <p class="warga-name">Kresna Tyo</p>
+          <p class="warga-no">No. 17</p>
+        </div>
+        <div class="warga-right">
+          <p class="warga-amount">Rp 20.000</p>
+          <span class="badge badge-lunas">Lunas</span>
+        </div>
+      </a>
+    </div>
+
+  </main>
+</body>
+</html>
