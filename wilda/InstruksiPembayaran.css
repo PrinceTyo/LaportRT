@@ -1,0 +1,163 @@
+/* CSS khusus halaman Instruksi Pembayaran (InstruksiPembayaran.html).
+   Berdiri sendiri, tidak bergantung pada CSS halaman lain. */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --navy: #03196e;
+  --text: #050505;
+  --muted: #919191;
+  --success: #1a7f23;
+  --error: #931a30;
+  --info: #00b4d8;
+  --card-border: rgba(0, 0, 0, 0.1);
+  --shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+  --white: #ffffff;
+  --bg: #fefefe;
+}
+
+body {
+  font-family: "Rubik", sans-serif;
+  background: #f3f4f6;
+  color: var(--text);
+}
+
+/* Frame layar seukuran iPhone 16 (390px) */
+.screen {
+  width: 100%;
+  max-width: 390px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--white);
+  padding: 41px 50px 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header: tombol kembali + judul */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.back {
+  width: 50px;
+  height: 50px;
+  background: var(--navy);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.header-title {
+  font-size: 20px;
+  font-weight: 400;
+}
+
+/* Kartu putih dengan bayangan lembut */
+.card {
+  background: var(--white);
+  border: 1px solid rgba(0, 0, 0, 0.24);
+  border-radius: 10px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+
+/* Kartu iuran */
+.iuran {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 57px;
+  padding: 0 14px;
+}
+
+.iuran-title {
+  font-size: 16px;
+}
+
+.iuran-due {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.iuran-amount {
+  font-size: 16px;
+}
+
+.label {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 37px 0 17px;
+}
+
+/* Pilihan metode: Transfer / Tunai */
+.metode {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 44px;
+}
+
+.metode-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 130px;
+  height: 35px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+  text-decoration: none;
+  background: var(--white);
+  border: 1px solid var(--navy);
+  border-radius: 10px;
+}
+
+.metode-btn.active {
+  color: var(--white);
+  background: var(--navy);
+}
+
+/* Kartu instruksi */
+.instruksi {
+  min-height: 129px;
+  padding: 23px 9px 12px;
+}
+
+.instruksi-title {
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 7px;
+}
+
+.instruksi-desc {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 14px;
+}
+
+/* Tombol di bawah layar */
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 41px;
+  margin-top: auto;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--white);
+  text-decoration: none;
+  background: var(--navy);
+  border-radius: 8px;
+}
+
+.btn:hover {
+  opacity: 0.92;
+}

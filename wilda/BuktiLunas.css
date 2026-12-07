@@ -1,0 +1,136 @@
+/* CSS khusus halaman Bukti Lunas (BuktiLunas.html).
+   Berdiri sendiri, tidak bergantung pada CSS halaman lain. */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --navy: #03196e;
+  --text: #050505;
+  --muted: #919191;
+  --success: #1a7f23;
+  --error: #931a30;
+  --info: #00b4d8;
+  --card-border: rgba(0, 0, 0, 0.1);
+  --shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+  --white: #ffffff;
+  --bg: #fefefe;
+}
+
+body {
+  font-family: "Rubik", sans-serif;
+  background: #f3f4f6;
+  color: var(--text);
+}
+
+/* Frame layar seukuran iPhone 16 (390px) */
+.screen {
+  width: 100%;
+  max-width: 390px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--white);
+  padding: 35px 50px 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header: tombol kembali + judul */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.back {
+  width: 50px;
+  height: 50px;
+  background: var(--navy);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.header-title {
+  font-size: 20px;
+  font-weight: 400;
+}
+
+/* Kartu bukti */
+.card {
+  background: var(--white);
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.receipt {
+  padding: 14px 8px 12px 12px;
+}
+
+/* Lingkaran centang hijau */
+.seal {
+  width: 30px;
+  height: 30px;
+  margin: 0 auto 5px;
+  background: var(--success);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.receipt-title {
+  text-align: center;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+/* Baris rincian */
+.rows {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  line-height: 14px;
+}
+
+.row dt {
+  color: var(--muted);
+}
+
+.row dd {
+  text-align: right;
+}
+
+/* Tombol di bawah layar */
+.btn-outline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 41px;
+  margin-top: auto;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+  text-decoration: none;
+  background: var(--bg);
+  border: 1px solid var(--navy);
+  border-radius: 8px;
+}
+
+.btn-outline:hover {
+  opacity: 0.92;
+}
