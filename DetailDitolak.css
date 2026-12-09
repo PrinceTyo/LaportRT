@@ -1,0 +1,261 @@
+/* Halaman: Detail Laporan - Ditolak */
+/* ===== Variabel warna ===== */
+:root {
+  --navy: #0a1a6b;
+  --ink: #111111;
+  --muted: #8a8a8a;
+  --line: #dcdcdc;
+  --green: #1e8a2d;
+  --red: #a3122f;
+  --red-soft: #fbd5cd;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Rubik", "Segoe UI", Arial, sans-serif;
+  color: var(--ink);
+  background: #fff;
+  line-height: 1.4;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+:focus-visible {
+  outline: 3px solid #6b7cff;
+  outline-offset: 2px;
+}
+
+/* ===== Bingkai layar (tampil seperti HP di layar lebar) ===== */
+.layar {
+  position: relative;
+  width: 100%;
+  max-width: 390px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: #fff;
+  padding: 0 24px 60px;
+}
+@media (min-width: 520px) {
+  body {
+    background: #444;
+    padding: 32px 0;
+  }
+  .layar {
+    min-height: 844px;
+    border-radius: 40px;
+    overflow: hidden;
+  }
+}
+
+/* ===== Status bar & indikator home ===== */
+.statusbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 6px 0;
+  font-weight: 500;
+  font-size: 15px;
+}
+.baterai {
+  width: 25px;
+  height: 12px;
+  border: 1.5px solid #888;
+  border-radius: 4px;
+  position: relative;
+}
+.baterai::before {
+  content: "";
+  position: absolute;
+  inset: 1.5px;
+  background: var(--ink);
+  border-radius: 2px;
+}
+.baterai::after {
+  content: "";
+  position: absolute;
+  right: -4px;
+  top: 3px;
+  width: 2px;
+  height: 4px;
+  background: #888;
+  border-radius: 0 2px 2px 0;
+}
+.home-indikator {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 134px;
+  height: 5px;
+  border-radius: 3px;
+  background: var(--ink);
+}
+
+/* ===== Header halaman ===== */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 36px 0 32px;
+}
+.tombol-kembali {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--navy);
+  color: #fff;
+  border-radius: 10px;
+}
+.tombol-kembali:hover {
+  background: #142a95;
+}
+.header h1 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* ===== Kotak umum (kartu putih berbayang) ===== */
+.kotak {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== Kartu laporan (biru tua) ===== */
+.kartu-laporan {
+  background: var(--navy);
+  color: #fff;
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+.kartu-laporan h2 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.kartu-laporan .meta {
+  font-size: 12px;
+  opacity: 0.9;
+  margin-bottom: 12px;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 14px;
+  border-radius: 999px;
+}
+
+/* ===== Foto laporan ===== */
+/* Ganti dengan foto asli: <img class="foto-laporan" src="paving.jpg" alt="..."> */
+.foto-laporan {
+  display: block;
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  margin: 16px 0 24px;
+  border-radius: 10px;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 130' preserveAspectRatio='none'%3E%3Cpath d='M0 70 L40 62 L70 80 L110 55 L150 75 L185 52 L230 68 L300 50' fill='none' stroke='%232f2d2b' stroke-width='5' stroke-linejoin='round'/%3E%3Cpath d='M110 55 L120 20 M150 75 L140 115 M185 52 L200 15 M70 80 L60 118' fill='none' stroke='%232f2d2b' stroke-width='3'/%3E%3C/svg%3E")
+      center / 100% 100% no-repeat,
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.06) 0 3px,
+      rgba(0, 0, 0, 0.06) 3px 6px
+    ),
+    linear-gradient(135deg, #a8a7a2, #8d8c87 60%, #a09f9a);
+}
+
+/* ===== Label bagian ===== */
+.label-bagian {
+  font-size: 13px;
+  font-weight: 500;
+  margin: 0 0 10px;
+  display: block;
+}
+
+/* ===== Daftar status laporan ===== */
+.status {
+  padding: 14px 16px;
+  list-style: none;
+  margin-bottom: 26px;
+}
+.status li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 0;
+}
+.status .ikon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+.status .ikon.ok {
+  background: var(--green);
+}
+.status strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+}
+.status small {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* ===== Khusus halaman: Ditolak ===== */
+.badge.ditolak {
+  background: var(--red-soft);
+  color: var(--red);
+}
+.status .ikon.gagal {
+  background: var(--red);
+}
+
+/* Alasan penolakan */
+.alasan {
+  padding: 14px 16px;
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.5;
+  margin-bottom: 22px;
+  min-height: 64px;
+}
+
+/* Tombol utama */
+.tombol-utama {
+  display: block;
+  width: 100%;
+  text-align: center;
+  background: var(--navy);
+  color: #fff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 13px;
+  border-radius: 8px;
+  border: 0;
+  cursor: pointer;
+}
+.tombol-utama:hover {
+  background: #142a95;
+}

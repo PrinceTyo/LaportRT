@@ -1,0 +1,339 @@
+/* Halaman: Kas RT */
+/* ===== Variabel warna ===== */
+:root {
+  --navy: #0a1a6b;
+  --ink: #111111;
+  --muted: #8a8a8a;
+  --line: #dcdcdc;
+  --green: #1e8a2d;
+  --red: #c0262d;
+  --soft: #f1f3fa;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Rubik", "Segoe UI", Arial, sans-serif;
+  color: var(--ink);
+  background: #fff;
+  line-height: 1.4;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+:focus-visible {
+  outline: 3px solid #6b7cff;
+  outline-offset: 2px;
+}
+
+/* ===== Bingkai layar (tampil seperti HP di layar lebar) ===== */
+.layar {
+  position: relative;
+  width: 100%;
+  max-width: 390px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: #fff;
+  padding: 0 24px 40px;
+  display: flex;
+  flex-direction: column;
+}
+@media (min-width: 520px) {
+  body {
+    background: #444;
+    padding: 32px 0;
+  }
+  .layar {
+    min-height: 844px;
+    border-radius: 40px;
+    overflow: hidden;
+  }
+}
+
+/* ===== Status bar & indikator home ===== */
+.statusbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 6px 0;
+  font-weight: 500;
+  font-size: 15px;
+}
+.baterai {
+  width: 25px;
+  height: 12px;
+  border: 1.5px solid #888;
+  border-radius: 4px;
+  position: relative;
+}
+.baterai::before {
+  content: "";
+  position: absolute;
+  inset: 1.5px;
+  background: var(--ink);
+  border-radius: 2px;
+}
+.baterai::after {
+  content: "";
+  position: absolute;
+  right: -4px;
+  top: 3px;
+  width: 2px;
+  height: 4px;
+  background: #888;
+  border-radius: 0 2px 2px 0;
+}
+.home-indikator {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 134px;
+  height: 5px;
+  border-radius: 3px;
+  background: var(--ink);
+}
+
+/* ===== Header halaman ===== */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 36px 0 32px;
+}
+.tombol-kembali {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--navy);
+  color: #fff;
+  border-radius: 10px;
+}
+.tombol-kembali:hover {
+  background: #142a95;
+}
+.header h1 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* ===== Kotak umum (kartu putih berbayang) ===== */
+.kotak {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== Judul halaman tanpa tombol kembali ===== */
+.judul {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 36px 0 24px;
+}
+
+/* ===== Kartu saldo ===== */
+.saldo {
+  background: var(--navy);
+  color: #fff;
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-bottom: 16px;
+}
+.saldo small {
+  display: block;
+  font-size: 12px;
+  opacity: 0.85;
+}
+.saldo strong {
+  display: block;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+/* ===== Tagihan iuran ===== */
+.tagihan {
+  padding: 14px 16px;
+  margin-bottom: 20px;
+}
+.tagihan .baris {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 12px;
+}
+.tagihan small {
+  font-size: 12px;
+  color: var(--muted);
+}
+.tagihan strong {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.tombol-utama {
+  display: block;
+  width: 100%;
+  text-align: center;
+  background: var(--navy);
+  color: #fff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 12px;
+  border-radius: 8px;
+  border: 0;
+  cursor: pointer;
+}
+.tombol-utama:hover {
+  background: #142a95;
+}
+
+/* ===== Kotak sukses ===== */
+.sukses {
+  text-align: center;
+  padding: 20px 16px;
+  margin-bottom: 20px;
+}
+.sukses .centang {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  margin: 0 auto 10px;
+  background: var(--green);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sukses strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+}
+.sukses small {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* ===== Tab Pemasukan / Pengeluaran (murni CSS, tanpa JavaScript) ===== */
+.sr {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.tabs label {
+  text-align: center;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 9px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+}
+#tab-masuk:checked ~ .tabs label[for="tab-masuk"],
+#tab-keluar:checked ~ .tabs label[for="tab-keluar"] {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #fff;
+}
+#tab-masuk:focus-visible ~ .tabs label[for="tab-masuk"],
+#tab-keluar:focus-visible ~ .tabs label[for="tab-keluar"] {
+  outline: 3px solid #6b7cff;
+  outline-offset: 2px;
+}
+
+.panel {
+  display: none;
+  list-style: none;
+  gap: 10px;
+}
+#tab-masuk:checked ~ .panels .panel-masuk,
+#tab-keluar:checked ~ .panels .panel-keluar {
+  display: grid;
+}
+
+.transaksi {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+}
+.transaksi strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+}
+.transaksi small {
+  font-size: 11px;
+  color: var(--muted);
+}
+.transaksi .nominal {
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.nominal.masuk {
+  color: var(--green);
+}
+.nominal.keluar {
+  color: var(--red);
+}
+
+/* ===== Navigasi bawah ===== */
+.layar {
+  padding-bottom: 0;
+}
+.navbawah {
+  position: sticky;
+  bottom: 0;
+  margin: 24px -24px 0;
+  background: var(--navy);
+  border-radius: 26px 26px 0 0;
+  padding: 16px 14px 30px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.navbawah a {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.85;
+}
+.navbawah a:hover {
+  opacity: 1;
+  background: rgba(255, 255, 255, 0.14);
+}
+.navbawah a.aktif {
+  background: #fff;
+  color: var(--navy);
+  opacity: 1;
+  transform: translateY(-12px);
+  box-shadow: 0 0 0 5px var(--navy);
+}
+.home-indikator {
+  background: #fff;
+}
