@@ -1,0 +1,154 @@
+/* CSS khusus halaman Tolak Laporan (TolakLaporan.html).
+   Berdiri sendiri, tidak bergantung pada CSS halaman lain. */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --navy: #03196e;
+  --text: #050505;
+  --muted: #919191;
+  --success: #1a7f23;
+  --error: #931a30;
+  --card-border: rgba(0, 0, 0, 0.1);
+  --shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+  --white: #ffffff;
+  --bg: #fefefe;
+}
+
+body {
+  font-family: "Rubik", sans-serif;
+  background: #f3f4f6;
+  color: var(--text);
+}
+
+/* Frame layar seukuran iPhone 16 (390px) */
+.screen {
+  width: 100%;
+  max-width: 390px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--white);
+  padding: 42px 50px 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header: tombol kembali + judul */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+  margin-bottom: 29px;
+}
+
+.back {
+  width: 50px;
+  height: 50px;
+  background: var(--navy);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.header-title {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+/* Form mengisi sisa tinggi layar, tombol kirim terdorong ke bawah */
+.form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  display: block;
+  font-size: 11px;
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+/* Alasan cepat */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 11px 18px;
+  margin-bottom: 22px;
+}
+
+.chip-input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.chip {
+  display: flex;
+  align-items: center;
+  height: 30px;
+  padding: 0 12px;
+  font-size: 12px;
+  color: var(--navy);
+  background: var(--white);
+  border: 1px solid rgba(0, 0, 0, 0.5);
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.chip-input:checked + .chip {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: var(--white);
+}
+
+.chip-input:focus-visible + .chip {
+  outline: 2px solid var(--navy);
+  outline-offset: 2px;
+}
+
+.textarea {
+  width: 100%;
+  height: 89px;
+  padding: 8px 15px;
+  font-family: inherit;
+  font-size: 11px;
+  color: var(--navy);
+  background: var(--white);
+  border: 1px solid rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  outline: none;
+  resize: none;
+}
+
+.textarea::placeholder {
+  color: var(--navy);
+}
+
+.textarea:focus {
+  border-color: var(--navy);
+}
+
+/* Tombol di bawah layar */
+.btn {
+  width: 100%;
+  height: 40px;
+  margin-top: auto;
+  font-family: inherit;
+  font-size: 12px;
+  color: #fafafa;
+  background: var(--error);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.92;
+}

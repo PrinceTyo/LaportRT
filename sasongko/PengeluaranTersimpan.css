@@ -1,0 +1,83 @@
+/* CSS khusus halaman Pengeluaran Tersimpan (PengeluaranTersimpan.html).
+   Berdiri sendiri, tidak bergantung pada CSS halaman lain. */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --navy: #03196e;
+  --text: #050505;
+  --success: #1a7f23;
+  --white: #ffffff;
+  --bg: #fefefe;
+}
+
+body {
+  font-family: "Rubik", sans-serif;
+  background: #f3f4f6;
+  color: var(--text);
+}
+
+/* Frame layar seukuran iPhone 16 (390px) */
+.screen {
+  width: 100%;
+  max-width: 390px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--white);
+  padding: 117px 50px 57px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Hasil: lingkaran centang + judul + catatan */
+.result {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.seal {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 8px;
+  background: var(--success);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.result-title {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 7px;
+}
+
+.result-note {
+  font-size: 8px;
+  opacity: 0.5;
+}
+
+/* Tombol di bawah layar */
+.btn-outline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 43px;
+  margin-top: auto;
+  font-size: 12px;
+  color: var(--navy);
+  text-decoration: none;
+  background: var(--bg);
+  border: 1px solid var(--navy);
+  border-radius: 10px;
+}
+
+.btn-outline:hover {
+  opacity: 0.92;
+}

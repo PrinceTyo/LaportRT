@@ -1,0 +1,210 @@
+/* CSS khusus halaman Beranda (Beranda.html).
+   Berdiri sendiri, tidak bergantung pada CSS halaman lain. */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --navy: #03196e;
+  --text: #050505;
+  --muted: #919191;
+  --success: #1a7f23;
+  --error: #931a30;
+  --info: #00b4d8;
+  --card-border: rgba(0, 0, 0, 0.1);
+  --shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+  --white: #ffffff;
+  --bg: #fefefe;
+}
+
+body {
+  font-family: "Rubik", sans-serif;
+  background: #f3f4f6;
+  color: var(--text);
+}
+
+/* Frame layar seukuran iPhone 16 (390px) */
+.screen {
+  width: 100%;
+  max-width: 390px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--white);
+  padding: 67px 50px 120px;
+}
+
+/* Kepala halaman: peran + judul, lonceng notifikasi di kanan */
+.top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.role {
+  font-size: 12px;
+  line-height: 14px;
+  color: var(--muted);
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 26px;
+  margin-top: 6px;
+}
+
+.bell {
+  width: 50px;
+  height: 50px;
+  margin-top: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--white);
+  border-radius: 10px;
+}
+
+/* Ringkasan laporan */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.stat {
+  height: 75px;
+  padding-top: 16px;
+  text-align: center;
+  color: inherit;
+  text-decoration: none;
+  background: var(--white);
+  border: 1px solid rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+}
+
+.stat-num {
+  font-size: 16px;
+  line-height: 21px;
+}
+
+.stat-label {
+  font-size: 12px;
+  line-height: 14px;
+  color: var(--muted);
+}
+
+.section-title {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 21px;
+  margin-bottom: 7px;
+}
+
+/* Daftar laporan masuk */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  margin-bottom: 8px;
+}
+
+.notif {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 53px;
+  padding: 0 10px 0 14px;
+  color: inherit;
+  text-decoration: none;
+  background: var(--bg);
+  border: 1px solid #d2d2d2;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.notif-title {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.notif-sub {
+  font-size: 8px;
+  color: var(--navy);
+  margin-top: 2px;
+}
+
+.notif-action {
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--navy);
+}
+
+/* Kartu kelola kas */
+.kas {
+  padding: 9px 13px 13px;
+  background: var(--white);
+  border: 1px solid rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+}
+
+.kas-title {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 21px;
+  margin-bottom: 6px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fafafa;
+  text-decoration: none;
+  background: var(--navy);
+  border-radius: 10px;
+}
+
+.btn:hover {
+  opacity: 0.92;
+}
+
+/* Bottom navigation: menu aktif berupa lingkaran navy yang menonjol ke atas */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 390px;
+  height: 81px;
+  background: var(--navy);
+  border-radius: 15px 15px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 0 14px;
+}
+
+.nav-item {
+  width: 59px;
+  height: 59px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.nav-item.active {
+  background: var(--navy);
+  border-radius: 50%;
+  margin-top: -44px;
+  box-shadow: 0 0 0 10px var(--white);
+}
