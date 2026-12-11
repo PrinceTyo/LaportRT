@@ -71,6 +71,11 @@ body { font-family: "Inter", sans-serif; background: #f3f4f6; color: var(--text)
   text-decoration: none;
 }
 
+.logout:hover {
+  background: #781324;
+  transition: background 0.5s;
+}
+
 .bottom-nav {
   position: fixed;
   bottom: 0;
