@@ -94,6 +94,11 @@ body {
   cursor: pointer;
 }
 
+.hero-btn:hover {
+  background: #f3f4f6eb;
+  transition: all 0.3s ease-in-out;
+}
+
 /* Kartu putih dengan bayangan lembut (dipakai saldo & laporan) */
 .card {
   background: var(--white);

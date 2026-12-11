@@ -127,7 +127,8 @@ body {
 }
 
 .btn:hover {
-  opacity: 0.92;
+  background: #0A2BAA;
+  transition: all 0.3s ease-in-out;
 }
 
 /* Teks daftar */
