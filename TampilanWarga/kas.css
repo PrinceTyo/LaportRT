@@ -1,0 +1,123 @@
+/* CSS khusus halaman Kas RT (kas.html). Berdiri sendiri. */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --navy: #0a1a6b;
+  --text: #111827;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --white: #ffffff;
+}
+
+body { font-family: "Inter", sans-serif; background: #f3f4f6; color: var(--text); }
+
+.screen {
+  width: 100%;
+  max-width: 390px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--white);
+  padding: 48px 24px 120px;
+}
+
+.title { font-size: 24px; font-weight: 600; margin-bottom: 20px; }
+
+.saldo {
+  background: var(--navy);
+  color: var(--white);
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin-bottom: 20px;
+}
+.saldo-label { font-size: 12px; margin-bottom: 4px; }
+.saldo-amount { font-size: 24px; font-weight: 500; }
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(17, 24, 39, 0.08);
+}
+
+.tagihan { padding: 16px; margin-bottom: 24px; }
+.tagihan-head,
+.row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.tagihan-head { margin-bottom: 18px; }
+.tagihan-amount { font-size: 14px; font-weight: 600; white-space: nowrap; }
+
+.row-title { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
+.sub { font-size: 11px; color: var(--muted); }
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  background: var(--navy);
+  color: var(--white);
+  border-radius: 8px;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+/* Tab Pemasukan / Pengeluaran tanpa JavaScript */
+.radio { position: absolute; opacity: 0; }
+.tabs { display: flex; gap: 12px; margin-bottom: 16px; }
+.tab {
+  flex: 1;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--navy);
+  border-radius: 8px;
+  color: var(--navy);
+  font-size: 13px;
+  cursor: pointer;
+}
+#masuk:checked ~ .tabs [for="masuk"],
+#keluar:checked ~ .tabs [for="keluar"] { background: var(--navy); color: var(--white); }
+#masuk:focus-visible ~ .tabs [for="masuk"],
+#keluar:focus-visible ~ .tabs [for="keluar"] { outline: 2px solid #1a73e8; outline-offset: 2px; }
+
+.list { display: none; }
+#masuk:checked ~ .list-masuk,
+#keluar:checked ~ .list-keluar { display: block; }
+
+.row { padding: 14px 16px; margin-bottom: 12px; }
+.masuk,
+.keluar { font-size: 12px; white-space: nowrap; }
+.masuk { color: #15803d; }
+.keluar { color: #b91c1c; }
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 390px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  padding-left: 31px;
+}
+.nav-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+.nav-item {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.nav-circle {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--navy);
+  border-radius: 50%;
+  transform: translateY(-13px);
+}

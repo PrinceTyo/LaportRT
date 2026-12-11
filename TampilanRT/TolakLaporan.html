@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tolak Laporan - Lapor RT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="TolakLaporan.css">
+</head>
+<body>
+  <main class="screen">
+    <header class="header">
+      <a class="back" href="TinjauLaporan.html" aria-label="Kembali">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M11 5l-7 7 7 7"/></svg>
+      </a>
+      <h1 class="title">Tolak Laporan</h1>
+    </header>
+
+    <p class="label">Pilih alasan cepat atau tulis sendiri</p>
+    <div class="chips">
+      <label class="chip"><input type="radio" name="alasan"><span>Laporan ganda</span></label>
+      <label class="chip"><input type="radio" name="alasan"><span>Bukan wewenang RT</span></label>
+      <label class="chip"><input type="radio" name="alasan"><span>Foto tidak jelas</span></label>
+    </div>
+
+    <label class="label" for="penolakan">Alasan penolakan</label>
+    <textarea id="penolakan" placeholder="Jelaskan alasan agar warga memahami"></textarea>
+
+    <a class="btn tolak bawah" href="LaporanMasuk.html">Kirim penolakan</a>
+  </main>
+</body>
+</html>

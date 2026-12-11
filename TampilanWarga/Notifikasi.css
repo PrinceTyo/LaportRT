@@ -1,0 +1,94 @@
+/* CSS khusus halaman Notifikasi (notifikasi.html).
+   Berdiri sendiri, tidak bergantung pada CSS halaman lain. */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --navy: #0a1a6b;
+  --text: #111827;
+  --muted: #9ca3af;
+  --border: #e5e7eb;
+  --white: #ffffff;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #f3f4f6;
+  color: var(--text);
+}
+
+/* Frame layar seukuran iPhone 16 (390px) */
+.screen {
+  width: 100%;
+  max-width: 390px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--white);
+  padding: 56px 32px 40px;
+}
+
+/* Header: tombol kembali + judul */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 40px;
+}
+
+.back {
+  width: 48px;
+  height: 48px;
+  background: var(--navy);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.header-title {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Daftar notifikasi */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.notif {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(17, 24, 39, 0.08);
+  color: inherit;
+  text-decoration: none;
+}
+
+.notif-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+
+.notif-sub {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.notif-time {
+  font-size: 11px;
+  color: var(--muted);
+  flex-shrink: 0;
+}

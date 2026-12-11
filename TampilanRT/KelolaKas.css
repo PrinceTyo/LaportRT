@@ -1,0 +1,88 @@
+/* CSS khusus KelolaKas.html. Berdiri sendiri. */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --navy: #0a1a6b;
+  --text: #111827;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --white: #ffffff;
+}
+
+body { font-family: "Inter", sans-serif; background: #f3f4f6; color: var(--text); }
+
+.screen {
+  width: 100%;
+  max-width: 390px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--white);
+  padding: 48px 24px 120px;
+}
+
+.title { font-size: 22px; font-weight: 600; margin-bottom: 20px; }
+.saldo { display: block; text-decoration: none; background: var(--navy); color: var(--white); border-radius: 14px; padding: 18px 20px; margin-bottom: 16px; }
+.saldo p { font-size: 12px; }
+.saldo strong { font-size: 24px; font-weight: 500; }
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  margin-bottom: 24px;
+  background: var(--navy);
+  color: var(--white);
+  border-radius: 8px;
+  font-size: 13px;
+  text-decoration: none;
+}
+.label { font-size: 12px; font-weight: 500; margin-bottom: 12px; }
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(17, 24, 39, 0.08);
+  color: var(--text);
+  text-decoration: none;
+}
+.row strong { display: block; font-size: 13px; margin-bottom: 2px; }
+.row small { display: block; font-size: 10px; color: var(--navy); }
+.badge { font-size: 10px; padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+.lunas { background: #dcfce7; color: #15803d; }
+.cek { background: #fde9d3; color: #b45309; }
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 390px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  padding-left: 31px;
+}
+.nav-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+.nav-item {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.nav-circle {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--navy);
+  border-radius: 50%;
+  transform: translateY(-13px);
+}

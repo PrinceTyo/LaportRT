@@ -1,0 +1,148 @@
+/* CSS khusus halaman Laporan masuk (LaporanMasuk.html). Berdiri sendiri. */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --navy: #0a1a6b;
+  --text: #111827;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --white: #ffffff;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #f3f4f6;
+  color: var(--text);
+}
+
+.screen {
+  width: 100%;
+  max-width: 390px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: var(--white);
+  padding: 48px 24px 120px;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+/* Filter status tanpa JavaScript */
+.radio {
+  position: absolute;
+  opacity: 0;
+}
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.filter {
+  flex: 1;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--navy);
+  border-radius: 8px;
+  color: var(--navy);
+  font-size: 11px;
+  cursor: pointer;
+}
+#semua:checked ~ .filters [for="semua"],
+#diproses:checked ~ .filters [for="diproses"],
+#selesai:checked ~ .filters [for="selesai"] {
+  background: var(--navy);
+  color: var(--white);
+}
+#semua:focus-visible ~ .filters [for="semua"],
+#diproses:focus-visible ~ .filters [for="diproses"],
+#selesai:focus-visible ~ .filters [for="selesai"] {
+  outline: 2px solid #1a73e8;
+  outline-offset: 2px;
+}
+#diproses:checked ~ .list .selesai,
+#selesai:checked ~ .list .proses {
+  display: none;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(17, 24, 39, 0.08);
+  color: var(--text);
+  text-decoration: none;
+}
+.card strong {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+.card small {
+  display: block;
+  font-size: 10px;
+  color: var(--navy);
+}
+.badge {
+  font-size: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.proses .badge {
+  background: #fde9d3;
+  color: #b45309;
+}
+.selesai .badge {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 390px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  padding-left: 31px;
+}
+.nav-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.nav-item {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.nav-circle {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--navy);
+  border-radius: 50%;
+  transform: translateY(-13px);
+}

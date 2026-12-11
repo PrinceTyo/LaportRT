@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Kas Warga - Lapor RT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="DaftarKasWarga.css">
+</head>
+<body>
+  <main class="screen">
+    <header class="header">
+      <a class="back" href="KelolaKas.html" aria-label="Kembali">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M11 5l-7 7 7 7"/></svg>
+      </a>
+      <h1 class="title">Daftar Kas Warga</h1>
+    </header>
+
+    <p class="label">Periode</p>
+    <section class="periode">
+      <div><h2>Iuran Oktober</h2><p class="sub">Jatuh tempo 15 Okt</p></div>
+      <p class="besar">Rp 20.000</p>
+    </section>
+
+    <p class="label">Filter Status</p>
+    <input class="radio" type="radio" name="status" id="semua" checked>
+    <input class="radio" type="radio" name="status" id="belum">
+    <input class="radio" type="radio" name="status" id="lunas">
+
+    <div class="filters">
+      <label class="filter" for="semua">Semua</label>
+      <label class="filter" for="belum">Belum Lunas</label>
+      <label class="filter" for="lunas">Lunas</label>
+    </div>
+
+    <div class="list">
+      <article class="card belum">
+        <div><h2>Ahmad Damar</h2><p class="sub">No. 12</p></div>
+        <div class="kanan"><p class="nominal">Rp 20.000</p><span class="badge">Belum Lunas</span></div>
+      </article>
+      <article class="card lunas">
+        <div><h2>Devandika Zacky</h2><p class="sub">No. 15</p></div>
+        <div class="kanan"><p class="nominal">Rp 20.000</p><span class="badge">Lunas</span></div>
+      </article>
+      <article class="card lunas">
+        <div><h2>Kresna Tyo</h2><p class="sub">No. 17</p></div>
+        <div class="kanan"><p class="nominal">Rp 20.000</p><span class="badge">Lunas</span></div>
+      </article>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laporan masuk - Lapor RT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="LaporanMasuk.css">
+</head>
+<body>
+  <main class="screen">
+    <h1 class="title">Laporan masuk</h1>
+
+    <input class="radio" type="radio" name="status" id="semua" checked>
+    <input class="radio" type="radio" name="status" id="diproses">
+    <input class="radio" type="radio" name="status" id="selesai">
+
+    <div class="filters">
+      <label class="filter" for="semua">Semua</label>
+      <label class="filter" for="diproses">Diproses</label>
+      <label class="filter" for="selesai">Selesai</label>
+    </div>
+
+    <div class="list">
+      <a class="card proses" href="TandaiSelesai.html">
+        <span><strong>Lampu jalan mati</strong><small>Jl. Melati - hari ini</small></span>
+        <span class="badge">Diproses</span>
+      </a>
+      <a class="card selesai" href="#">
+        <span><strong>Jalan Berlubang</strong><small>Gang 2 - kemarin</small></span>
+        <span class="badge">Selesai</span>
+      </a>
+      <a class="card proses" href="#">
+        <span><strong>Saluran air tersumbat</strong><small>Gang 3 - 2 hari lalu</small></span>
+        <span class="badge">Diproses</span>
+      </a>
+    </div>
+  </main>
+
+  <nav class="bottom-nav">
+    <!-- Latar navy dengan lekukan putih di bawah menu aktif -->
+    <svg class="nav-bg" viewBox="0 0 390 80" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 80 V16 Q0 0 16 0 H89 C103 0 110.8 39.2 124.8 53.2 A37 37 0 0 0 177.2 53.2 C191.2 39.2 199 0 213 0 H374 Q390 0 390 16 V80 Z" fill="#0a1a6b"/>
+    </svg>
+    <a class="nav-item" href="Beranda.html" aria-label="Beranda">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3 2.5 11.2H5V20h5v-6h4v6h5v-8.8h2.5z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg>
+    </a>
+    <a class="nav-item" href="LaporanMasuk.html" aria-label="Laporan masuk">
+      <span class="nav-circle"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#fff"/><path d="M12 7.5v9M7.5 12h9" stroke="#0a1a6b" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+    </a>
+    <a class="nav-item" href="KelolaKas.html" aria-label="Kas RT">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5" fill="#fff"/><path d="M9 8.5h6M9 12.5h6" stroke="#0a1a6b" stroke-width="2" stroke-linecap="round"/></svg>
+    </a>
+    <a class="nav-item" href="Profil.html" aria-label="Profil">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="8" r="4.5" fill="#fff"/><path d="M3.5 21a8.5 8.5 0 0 1 17 0z" fill="#fff"/></svg>
+    </a>
+  </nav>
+</body>
+</html>

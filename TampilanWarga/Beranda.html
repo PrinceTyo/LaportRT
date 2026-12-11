@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda - Lapor RT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="beranda.css">
+</head>
+<body>
+  <main class="screen">
+
+    <header class="header">
+      <h1 class="header-title">Beranda</h1>
+      <a class="bell" href="notifikasi.html" aria-label="Notifikasi">
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#0a1a6b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 9a6 6 0 0 1 12 0c0 6 2 7.5 2 7.5H4S6 15 6 9z"/>
+          <path d="M10 20a2 2 0 0 0 4 0"/>
+        </svg>
+        <span class="bell-dot"></span>
+      </a>
+    </header>
+
+    <section class="hero">
+      <h2 class="hero-title">Ada fasilitas rusak Atau keluhan sekitar?</h2>
+      <a class="hero-btn" href="laporan.html">Buat Laporan</a>
+    </section>
+
+    <section class="card saldo">
+      <div>
+        <p class="saldo-label">Saldo kas RT</p>
+        <p class="saldo-amount">Rp. 2.450.000</p>
+      </div>
+      <a class="link" href="kas.html">Iuran saya</a>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h3 class="section-title">Laporan terbaru saya</h3>
+        <a class="link" href="RiawayatLaporan.html">Lihat semua</a>
+      </div>
+
+      <article class="card report">
+        <div>
+          <p class="report-title">Lampu jalan mati</p>
+          <p class="report-sub">Jl. Mawar · 2 hari lalu</p>
+        </div>
+        <span class="badge badge-proses">Diproses</span>
+      </article>
+
+      <article class="card report">
+        <div>
+          <p class="report-title">Sampah menumpuk</p>
+          <p class="report-sub">Blok 5 · Kemarin</p>
+        </div>
+        <span class="badge badge-selesai">Selesai</span>
+      </article>
+    </section>
+
+  </main>
+
+  <nav class="bottom-nav">
+    <!-- Latar navy dengan lekukan putih di bawah menu aktif -->
+    <svg class="nav-bg" viewBox="0 0 390 80" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 80 V9 Q0 0 9 0 H9 C23 0 30.8 39.2 44.8 53.2 A37 37 0 0 0 97.2 53.2 C111.2 39.2 119 0 133 0 H374 Q390 0 390 16 V80 Z" fill="#0a1a6b"/>
+    </svg>
+    <a class="nav-item" href="beranda.html" aria-label="Beranda">
+      <span class="nav-circle"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3 2.5 11.2H5V20h5v-6h4v6h5v-8.8h2.5z" fill="#fff" stroke="#fff" stroke-width="1" stroke-linejoin="round"/></svg></span>
+    </a>
+    <a class="nav-item" href="RiawayatLaporan.html" aria-label="Buat laporan">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#fff"/><path d="M12 7.5v9M7.5 12h9" stroke="#0a1a6b" stroke-width="2.4" stroke-linecap="round"/></svg>
+    </a>
+    <a class="nav-item" href="kas.html" aria-label="Kas RT">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5" fill="#fff"/><path d="M9 8.5h6M9 12.5h6" stroke="#0a1a6b" stroke-width="2" stroke-linecap="round"/></svg>
+    </a>
+    <a class="nav-item" href="profil.html" aria-label="Profil">
+      <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="8" r="4.5" fill="#fff"/><path d="M3.5 21a8.5 8.5 0 0 1 17 0z" fill="#fff"/></svg>
+    </a>
+  </nav>
+</body>
+</html>
