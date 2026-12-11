@@ -97,16 +97,6 @@ body {
   position: relative;
 }
 
-.input-wrap .input {
-  padding-right: 48px;
-}
-
-.eye {
-  position: absolute;
-  right: 16px;
-  top: 13px;
-}
-
 /* Tombol */
 .btn {
   display: flex;
