@@ -1,0 +1,65 @@
+/* CSS khusus PengeluaranTersimpan.html. Berdiri sendiri. */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.screen {
+  width: 100%;
+  max-width: 390px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: #fff;
+  padding: 48px 32px 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+.content {
+  margin: auto 0;
+  text-align: center;
+}
+
+.circle {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1b7f23;
+  border-radius: 50%;
+}
+
+.content h1 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.content p {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #8a8f98;
+}
+
+.btn {
+  margin-top: auto;
+  height: 44px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid #0a1a6b;
+  border-radius: 10px;
+  color: #0a1a6b;
+  font-size: 13px;
+  text-decoration: none;
+}
