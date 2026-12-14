@@ -103,6 +103,11 @@ body {
   color: #b45309;
 }
 
+.badge-selesai {
+  background: #dcfce7;
+  color: #15803d;
+}
+
 /* Status laporan */
 .section-title {
   font-size: 12px;
