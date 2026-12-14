@@ -108,6 +108,11 @@ body {
   color: #15803d;
 }
 
+.badge-ditolak {
+  background: #fde2e2;
+  color: #b91c1c;
+}
+
 /* Status laporan */
 .section-title {
   font-size: 12px;
@@ -153,6 +158,10 @@ body {
 
 .dot-next {
   background: #e5e7eb;
+}
+
+.dot-reject {
+  background: #b91c1c;
 }
 
 .step-title {
