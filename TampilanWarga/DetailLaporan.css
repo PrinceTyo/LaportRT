@@ -165,3 +165,17 @@ body {
 .step-next .step-title {
   color: #6b7280;
 }
+
+.badge-selesai {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.badge-ditolak {
+  background: #fde2e2;
+  color: #b91c1c;
+}
+
+.dot-reject {
+  background: #b91c1c;
+}

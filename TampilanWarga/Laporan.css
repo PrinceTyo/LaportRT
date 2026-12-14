@@ -195,3 +195,24 @@ body {
 .btn-outline:hover {
   background: #f5f6fb;
 }
+
+/* Sembunyikan semua foto kategori */
+.photo-jalan,
+.photo-lampu,
+.photo-sampah,
+.photo-lainnya {
+  display: none;
+}
+
+/* Tampilkan foto kategori yang diklik */
+#kat-jalan:target ~ .photo-jalan,
+#kat-lampu:target ~ .photo-lampu,
+#kat-sampah:target ~ .photo-sampah,
+#kat-lainnya:target ~ .photo-lainnya {
+  display: block;
+}
+
+/* Default (belum ada yang diklik): foto Sampah */
+.form:not(:has(.kat:target)) .photo-sampah {
+  display: block;
+}
