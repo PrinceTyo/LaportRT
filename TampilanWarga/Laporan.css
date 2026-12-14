@@ -85,19 +85,16 @@ body {
   margin-bottom: 8px;
 }
 
+.radio {
+  position: absolute;
+  opacity: 0;
+}
+
 /* Pilihan kategori (radio disembunyikan, label jadi tombol) */
 .chips {
   display: flex;
   gap: 8px;
   margin-bottom: 20px;
-}
-
-/* Penanda kosong untuk :target, tidak terlihat */
-.kat {
-  position: absolute;
-  top: 0;
-  width: 0;
-  height: 0;
 }
 
 .chip {
@@ -116,17 +113,10 @@ body {
   cursor: pointer;
 }
 
-/* Kategori terpilih: yang diklik (:target) berisi navy */
-#kat-jalan:target ~ .chips .chip-jalan,
-#kat-lampu:target ~ .chips .chip-lampu,
-#kat-sampah:target ~ .chips .chip-sampah,
-#kat-lainnya:target ~ .chips .chip-lainnya {
-  background: var(--navy);
-  color: var(--white);
-}
-
-/* Default (belum ada yang diklik): Sampah terpilih */
-.form:not(:has(.kat:target)) .chip-sampah {
+#jalan:checked ~ .chips .chip-jalan,
+#lampu:checked ~ .chips .chip-lampu,
+#sampah:checked ~ .chips .chip-sampah,
+#lainnya:checked ~ .chips .chip-lainnya {
   background: var(--navy);
   color: var(--white);
 }
