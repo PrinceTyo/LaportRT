@@ -1,5 +1,9 @@
 /* CSS khusus halaman Ajukan Pembayaran (bayar.html). Berdiri sendiri. */
-* { margin: 0; padding: 0; box-sizing: border-box; }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
 :root {
   --navy: #0a1a6b;
@@ -9,7 +13,11 @@
   --white: #ffffff;
 }
 
-body { font-family: "Inter", sans-serif; background: #f3f4f6; color: var(--text); }
+body {
+  font-family: "Inter", sans-serif;
+  background: #f3f4f6;
+  color: var(--text);
+}
 
 .screen {
   width: 100%;
@@ -22,7 +30,12 @@ body { font-family: "Inter", sans-serif; background: #f3f4f6; color: var(--text)
   flex-direction: column;
 }
 
-.header { display: flex; align-items: center; gap: 16px; margin-bottom: 40px; }
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 40px;
+}
 .back {
   width: 52px;
   height: 52px;
@@ -33,7 +46,10 @@ body { font-family: "Inter", sans-serif; background: #f3f4f6; color: var(--text)
   background: var(--navy);
   border-radius: 12px;
 }
-.title { font-size: 20px; font-weight: 600; }
+.title {
+  font-size: 20px;
+  font-weight: 600;
+}
 
 .card {
   border: 1px solid var(--border);
@@ -47,14 +63,36 @@ body { font-family: "Inter", sans-serif; background: #f3f4f6; color: var(--text)
   padding: 12px 16px;
   margin-bottom: 24px;
 }
-.strong { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
-.sub { font-size: 11px; color: var(--muted); }
-.amount { font-size: 12px; font-weight: 600; }
-.label { font-size: 13px; margin-bottom: 10px; }
+.strong {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+.sub {
+  font-size: 11px;
+  color: var(--muted);
+}
+.amount {
+  font-size: 12px;
+  font-weight: 600;
+}
+.label {
+  font-size: 13px;
+  margin-bottom: 10px;
+}
 
 /* Pilihan metode tanpa JavaScript */
-.radio { position: absolute; opacity: 0; width: 1px; height: 1px; }
-.tabs { display: flex; gap: 16px; margin-bottom: 20px; }
+.radio {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+.tabs {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+}
 .tab {
   flex: 1;
   height: 42px;
@@ -68,17 +106,41 @@ body { font-family: "Inter", sans-serif; background: #f3f4f6; color: var(--text)
   cursor: pointer;
 }
 #transfer:checked ~ .tabs [for="transfer"],
-#tunai:checked ~ .tabs [for="tunai"] { background: var(--navy); color: var(--white); }
+#tunai:checked ~ .tabs [for="tunai"] {
+  background: var(--navy);
+  color: var(--white);
+}
 #transfer:focus-visible ~ .tabs [for="transfer"],
-#tunai:focus-visible ~ .tabs [for="tunai"] { outline: 2px solid #1a73e8; outline-offset: 2px; }
+#tunai:focus-visible ~ .tabs [for="tunai"] {
+  outline: 2px solid #1a73e8;
+  outline-offset: 2px;
+}
 
-.panel { display: none; flex: 1; flex-direction: column; }
+.panel {
+  display: none;
+  flex: 1;
+  flex-direction: column;
+}
 #transfer:checked ~ .panel-transfer,
-#tunai:checked ~ .panel-tunai { display: flex; }
+#tunai:checked ~ .panel-tunai {
+  display: flex;
+}
 
-.box { padding: 16px; margin-bottom: 24px; }
-.rekening { font-size: 18px; font-weight: 600; margin-top: 8px; }
-.desc { font-size: 13px; line-height: 1.5; color: var(--muted); margin-top: 8px; }
+.box {
+  padding: 16px;
+  margin-bottom: 24px;
+}
+.rekening {
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 8px;
+}
+.desc {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--muted);
+  margin-top: 8px;
+}
 
 .upload {
   position: relative;
@@ -94,7 +156,9 @@ body { font-family: "Inter", sans-serif; background: #f3f4f6; color: var(--text)
   cursor: pointer;
   margin-bottom: 24px;
 }
-.upload:focus-within { border-color: #1a73e8; }
+.upload:focus-within {
+  border-color: #1a73e8;
+}
 
 /* Tombol menempel di bawah layar */
 .btn-outline {

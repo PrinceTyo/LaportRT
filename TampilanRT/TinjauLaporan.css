@@ -1,7 +1,15 @@
 /* CSS khusus TinjauLaporan.html. Berdiri sendiri. */
-* { margin: 0; padding: 0; box-sizing: border-box; }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-body { font-family: "Inter", sans-serif; background: #f3f4f6; color: #111827; }
+body {
+  font-family: "Inter", sans-serif;
+  background: #f3f4f6;
+  color: #111827;
+}
 
 .screen {
   width: 100%;
@@ -14,7 +22,12 @@ body { font-family: "Inter", sans-serif; background: #f3f4f6; color: #111827; }
   flex-direction: column;
 }
 
-.header { display: flex; align-items: center; gap: 32px; margin-bottom: 32px; }
+.header {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 32px;
+}
 .back {
   width: 52px;
   height: 52px;
@@ -24,7 +37,10 @@ body { font-family: "Inter", sans-serif; background: #f3f4f6; color: #111827; }
   background: #0a1a6b;
   border-radius: 12px;
 }
-.title { font-size: 20px; font-weight: 600; }
+.title {
+  font-size: 20px;
+  font-weight: 600;
+}
 .btn {
   height: 44px;
   flex-shrink: 0;
@@ -36,14 +52,51 @@ body { font-family: "Inter", sans-serif; background: #f3f4f6; color: #111827; }
   font-size: 13px;
   text-decoration: none;
 }
-.utama { background: #0a1a6b; color: #fff; }
-.label { font-size: 11px; color: #0a1a6b; margin-bottom: 10px; }
-.bawah { margin-top: auto; }
+.utama {
+  background: #0a1a6b;
+  color: #fff;
+}
+.label {
+  font-size: 11px;
+  color: #0a1a6b;
+  margin-bottom: 10px;
+}
+.bawah {
+  margin-top: auto;
+}
 
-.foto { width: 100%; height: 110px; object-fit: cover; border: 1px solid #0a1a6b; border-radius: 10px; margin-bottom: 20px; }
-.info { border: 1px solid #6b7280; border-radius: 10px; padding: 12px; }
-.info h2 { font-size: 13px; margin-bottom: 6px; }
-.meta { font-size: 11px; line-height: 1.5; color: #0a1a6b; margin-bottom: 6px; }
-.isi { font-size: 12px; }
-.tanya { font-size: 10px; color: #9ca3af; margin-top: 6px; }
-.garis { color: #0a1a6b; margin-top: 12px; }
+.foto {
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  border: 1px solid #0a1a6b;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.info {
+  border: 1px solid #6b7280;
+  border-radius: 10px;
+  padding: 12px;
+}
+.info h2 {
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+.meta {
+  font-size: 11px;
+  line-height: 1.5;
+  color: #0a1a6b;
+  margin-bottom: 6px;
+}
+.isi {
+  font-size: 12px;
+}
+.tanya {
+  font-size: 10px;
+  color: #9ca3af;
+  margin-top: 6px;
+}
+.garis {
+  color: #0a1a6b;
+  margin-top: 12px;
+}

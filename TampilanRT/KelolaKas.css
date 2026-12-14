@@ -1,5 +1,9 @@
 /* CSS khusus KelolaKas.html. Berdiri sendiri. */
-* { margin: 0; padding: 0; box-sizing: border-box; }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
 :root {
   --navy: #0a1a6b;
@@ -9,7 +13,11 @@
   --white: #ffffff;
 }
 
-body { font-family: "Inter", sans-serif; background: #f3f4f6; color: var(--text); }
+body {
+  font-family: "Inter", sans-serif;
+  background: #f3f4f6;
+  color: var(--text);
+}
 
 .screen {
   width: 100%;
@@ -20,10 +28,27 @@ body { font-family: "Inter", sans-serif; background: #f3f4f6; color: var(--text)
   padding: 48px 24px 120px;
 }
 
-.title { font-size: 22px; font-weight: 600; margin-bottom: 20px; }
-.saldo { display: block; text-decoration: none; background: var(--navy); color: var(--white); border-radius: 14px; padding: 18px 20px; margin-bottom: 16px; }
-.saldo p { font-size: 12px; }
-.saldo strong { font-size: 24px; font-weight: 500; }
+.title {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+.saldo {
+  display: block;
+  text-decoration: none;
+  background: var(--navy);
+  color: var(--white);
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin-bottom: 16px;
+}
+.saldo p {
+  font-size: 12px;
+}
+.saldo strong {
+  font-size: 24px;
+  font-weight: 500;
+}
 .btn {
   display: flex;
   align-items: center;
@@ -36,7 +61,11 @@ body { font-family: "Inter", sans-serif; background: #f3f4f6; color: var(--text)
   font-size: 13px;
   text-decoration: none;
 }
-.label { font-size: 12px; font-weight: 500; margin-bottom: 12px; }
+.label {
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 12px;
+}
 .row {
   display: flex;
   align-items: center;
@@ -49,11 +78,30 @@ body { font-family: "Inter", sans-serif; background: #f3f4f6; color: var(--text)
   color: var(--text);
   text-decoration: none;
 }
-.row strong { display: block; font-size: 13px; margin-bottom: 2px; }
-.row small { display: block; font-size: 10px; color: var(--navy); }
-.badge { font-size: 10px; padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
-.lunas { background: #dcfce7; color: #15803d; }
-.cek { background: #fde9d3; color: #b45309; }
+.row strong {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+.row small {
+  display: block;
+  font-size: 10px;
+  color: var(--navy);
+}
+.badge {
+  font-size: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.lunas {
+  background: #dcfce7;
+  color: #15803d;
+}
+.cek {
+  background: #fde9d3;
+  color: #b45309;
+}
 
 .bottom-nav {
   position: fixed;
@@ -67,7 +115,13 @@ body { font-family: "Inter", sans-serif; background: #f3f4f6; color: var(--text)
   align-items: center;
   padding-left: 31px;
 }
-.nav-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+.nav-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
 .nav-item {
   position: relative;
   width: 80px;

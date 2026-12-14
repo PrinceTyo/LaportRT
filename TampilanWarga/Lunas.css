@@ -1,7 +1,15 @@
 /* CSS khusus halaman Bukti Lunas. Berdiri sendiri. */
-* { margin: 0; padding: 0; box-sizing: border-box; }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-body { font-family: "Inter", sans-serif; background: #f3f4f6; color: #111827; }
+body {
+  font-family: "Inter", sans-serif;
+  background: #f3f4f6;
+  color: #111827;
+}
 
 .screen {
   width: 100%;
@@ -38,7 +46,12 @@ body { font-family: "Inter", sans-serif; background: #f3f4f6; color: #111827; }
   text-decoration: none;
 }
 
-.header { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+}
 .back {
   width: 52px;
   height: 52px;
@@ -48,7 +61,10 @@ body { font-family: "Inter", sans-serif; background: #f3f4f6; color: #111827; }
   background: #0a1a6b;
   border-radius: 12px;
 }
-.title { font-size: 20px; font-weight: 600; }
+.title {
+  font-size: 20px;
+  font-weight: 600;
+}
 
 .card {
   border: 1px solid #e5e7eb;
@@ -57,7 +73,21 @@ body { font-family: "Inter", sans-serif; background: #f3f4f6; color: #111827; }
   padding: 28px 16px 12px;
   margin-bottom: 24px;
 }
-.circle { background: #1b7f23; }
-.status { text-align: center; font-size: 16px; font-weight: 600; margin-bottom: 24px; }
-.row { display: flex; justify-content: space-between; font-size: 12px; padding: 7px 0; }
-.row dt { color: #8a8f98; }
+.circle {
+  background: #1b7f23;
+}
+.status {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  padding: 7px 0;
+}
+.row dt {
+  color: #8a8f98;
+}

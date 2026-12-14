@@ -1,7 +1,15 @@
 /* CSS khusus Notifikasi.html. Berdiri sendiri. */
-* { margin: 0; padding: 0; box-sizing: border-box; }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
-body { font-family: "Inter", sans-serif; background: #f3f4f6; color: #111827; }
+body {
+  font-family: "Inter", sans-serif;
+  background: #f3f4f6;
+  color: #111827;
+}
 
 .screen {
   width: 100%;
@@ -12,7 +20,12 @@ body { font-family: "Inter", sans-serif; background: #f3f4f6; color: #111827; }
   padding: 48px 32px 32px;
 }
 
-.header { display: flex; align-items: center; gap: 32px; margin-bottom: 32px; }
+.header {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 32px;
+}
 .back {
   width: 52px;
   height: 52px;
@@ -22,7 +35,10 @@ body { font-family: "Inter", sans-serif; background: #f3f4f6; color: #111827; }
   background: #0a1a6b;
   border-radius: 12px;
 }
-.title { font-size: 20px; font-weight: 600; }
+.title {
+  font-size: 20px;
+  font-weight: 600;
+}
 .card {
   display: flex;
   justify-content: space-between;
@@ -35,6 +51,18 @@ body { font-family: "Inter", sans-serif; background: #f3f4f6; color: #111827; }
   color: #111827;
   text-decoration: none;
 }
-.card strong { display: block; font-size: 13px; margin-bottom: 2px; }
-.card small { display: block; font-size: 10px; color: #0a1a6b; }
-.card time { font-size: 10px; color: #9ca3af; white-space: nowrap; }
+.card strong {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+.card small {
+  display: block;
+  font-size: 10px;
+  color: #0a1a6b;
+}
+.card time {
+  font-size: 10px;
+  color: #9ca3af;
+  white-space: nowrap;
+}

@@ -161,7 +161,7 @@ body {
 }
 
 .btn:hover {
-  opacity: 0.90;
+  opacity: 0.9;
   transition: opacity 0.5s;
 }
 
